@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charles Eboma — Portfolio</title>
+  <meta name="description" content="Portfolio de Charles Eboma, étudiant BTS SIO SLAM, futur ingénieur DevOps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     INTRO : compte à rebours façon pellicule (affiché 1 fois par visite)
+     ============================================================ -->
+<div id="intro" class="intro" aria-hidden="true">
+  <pre class="intro__boot" id="introBoot"></pre>
+  <div class="intro__leader" id="introLeader">
+    <svg class="intro__ring" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="90" />
+      <line x1="100" y1="0" x2="100" y2="200" />
+      <line x1="0" y1="100" x2="200" y2="100" />
+    </svg>
+    <span class="intro__num" id="introNum">3</span>
+  </div>
+  <button class="intro__skip" id="introSkip">Passer l'intro ▸</button>
+</div>
+
+<!-- Effets d'écran -->
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<header class="nav" id="nav">
+  <a href="#accueil" class="nav__logo">~/charles<span class="cursor">_</span></a>
+  <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="nav__links" id="navLinks">
+    <a href="#casting">Casting</a>
+    <a href="#filmographie">Filmographie</a>
+    <a href="#tournage">Tournage</a>
+    <a href="#synthese">Synthèse</a>
+    <a href="#veille">Making-of</a>
+    <a href="#recompenses">Récompenses</a>
+    <a href="#hors-champ">Hors-champ</a>
+    <a href="#generique">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============================================================
+     01 — HERO / BANDE-ANNONCE
+     ============================================================ -->
+<section class="hero" id="accueil">
+  <div class="hero__bg">
+    <!-- IMAGE DE FOND : remplace images/hero.jpg (paysage, sombre de préférence) -->
+    <img src="images/hero.jpg" alt="" class="hero__img">
+  </div>
+  <div class="hero__content">
+    <p class="hero__pre"><span class="prompt">$</span> <span id="typed" data-text="./ingetis --presente"></span><span class="cursor">_</span></p>
+    <h1 class="hero__title reveal">Charles <br><span>Eboma</span></h1>
+    <p class="hero__tagline reveal">
+      <!-- ACCROCHE : une phrase qui te résume -->
+      Développeur en formation. Futur ingénieur DevOps. En salle dès 2027.
+    </p>
+    <div class="hero__meta reveal">
+      <span class="badge">BTS SIO · SLAM</span>
+      <span class="badge">Alternance · Paritel</span>
+      <span class="badge">Créteil (94)</span>
+    </div>
+    <div class="hero__cta reveal">
+      <a href="#filmographie" class="btn btn--gold">▶ Voir la filmographie</a>
+      <!-- CV : dépose ton CV dans docs/cv.pdf -->
+      <a href="docs/cv.pdf" class="btn btn--ghost" download>Télécharger le CV</a>
+    </div>
+  </div>
+  <a href="#casting" class="hero__scroll" aria-label="Défiler">Défiler</a>
+</section>
+
+<!-- ============================================================
+     02 — CASTING (À PROPOS + PARCOURS)
+     ============================================================ -->
+<section class="section" id="casting">
+  <div class="section__head reveal">
+    <span class="section__num">Scène 01</span>
+    <h2 class="section__title">Le casting</h2>
+  </div>
+
+  <div class="casting">
+    <figure class="poster reveal">
+      <!-- PHOTO : remplace images/portrait.jpg (format portrait 2:3) -->
+      <img src="./images/portrait_cinematique.png" alt="Portrait de Charles Eboma">
+      <figcaption>Dans le rôle principal</figcaption>
+    </figure>
+
+    <div class="casting__text reveal">
+      <p class="lead">
+        Bienvenue sur mon portfolio. Je m'appelle Charles Eboma, étudiant en BTS SIO option SLAM à INGETIS Paris et en alternance comme technicien support chez Paritel.
+      </p>
+      <p>
+        Passionné par le développement web, j'aime concevoir des sites modernes et intuitifs, où le design sert la fonctionnalité. Je travaille avec HTML, CSS, JavaScript, Bootstrap, PHP et SQL, et chaque projet est pour moi l'occasion de progresser et de relever de nouveaux défis.
+      </p>
+      <p>
+        Amateur de cinéma, de photographie et de montage vidéo, j'aborde chaque réalisation comme un film : un scénario solide, une mise en scène soignée. Découvrez mes projets, consultez ma <a href="docs/cv.pdf" target="_blank" rel="noopener">fiche technique</a>, ou contactez-moi pour en discuter.
+      </p>
+
+      <dl class="specs">
+        <div><dt>Formation</dt><dd>BTS SIO option SLAM — INGETIS Paris</dd></div>
+        <div><dt>Session</dt><dd>2027</dd></div>
+        <div><dt>Alternance</dt><dd>Paritel — Hotline / support technique</dd></div>
+        <div><dt>Objectif</dt><dd>Licence Pro DevOps → Ingénieur Cloud DevOps</dd></div>
+        <div><dt>Langues</dt><dd>Français, Anglais B2, Espagnol B1</dd></div>
+        <div><dt>Permis</dt><dd>B</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <h3 class="sub reveal">L'histoire du personnage</h3>
+  <div class="casting__text reveal">
+    <p>Toute bonne histoire commence loin de là où elle finit.</p>
+    <p>La mienne s'ouvre derrière un comptoir. Un BTS MCO en poche, plusieurs années en restauration, des clients à servir et des sourires à décrocher : j'y ai appris le sens du service, l'esprit d'équipe et l'art de garder son calme quand la salle est pleine.</p>
+    <p>Puis vient le tournant du récit : l'informatique. Aujourd'hui, au service technique client de Paritel, je réponds à ceux qui appellent quand plus rien ne marche. Alarmes, vidéosurveillance, mobilité : je diagnostique, je résous, je consigne chaque intrigue dans Kairos et tiens à jour la mémoire des clients dans la base Olympe.</p>
+    <p>La suite du scénario est déjà écrite : une Licence Pro DevOps, puis le métier d'ingénieur Cloud DevOps. <em>À suivre…</em></p>
+  </div>
+
+  <!-- PARCOURS : ajoute/supprime des <li> -->
+  <h3 class="sub reveal">Parcours</h3>
+  <ol class="timeline">
+    <li class="reveal">
+      <span class="timeline__date">2025 — 2027</span>
+      <h4>BTS SIO option SLAM</h4>
+      <p>INGETIS Paris · alternance chez Paritel</p>
+    </li>
+    <li class="reveal">
+      <span class="timeline__date">2022 — 2024</span>
+      <h4>BTS MCO (obtenu)</h4>
+      <p>IGENSIA · alternance en restauration chez La Croissanterie (Orly)</p>
+    </li>
+    <li class="reveal">
+      <span class="timeline__date">2021</span>
+      <h4>Baccalauréat STMG, spécialité Gestion et Finance</h4>
+      <p>Lycée Léon-Blum, Créteil</p>
+    </li>
+  </ol>
+
+
+<!-- ============================================================
+     03 — FILMOGRAPHIE (RÉALISATIONS PROFESSIONNELLES E5)
+     Chaque carte = 1 réalisation. Le contenu du bloc .film__details
+     s'affiche dans la fenêtre au clic. Duplique une <article> pour en ajouter.
+     ============================================================ -->
+<section class="section section--dark" id="filmographie">
+  <div class="section__head reveal">
+    <span class="section__num">Scène 02</span>
+    <h2 class="section__title">Filmographie</h2>
+    <p class="section__intro">Mes réalisations professionnelles, en cours et en entreprise.</p>
+  </div>
+
+  <div class="films">
+
+    <!-- ===== RÉALISATION 1 ===== -->
+    <article class="film reveal" tabindex="0">
+      <div class="film__poster">
+        <img src="images/logo-fairrepair.png" alt="Capture du projet Fair'repair">
+        <span class="film__rating">R1</span>
+      </div>
+      <div class="film__info">
+        <h3>Fair'repair</h3>
+        <p class="film__genre">Application web · PHP · MySQL</p>
+        <p class="film__year">2026 · En formation</p>
+      </div>
+      <div class="film__details" hidden>
+        <p class="modal__tag">Réalisation 1 · Contexte : formation · BTS SIO SLAM · depuis le 09/09/26</p>
+        <h3>Fair'repair</h3>
+        <p><strong>Synopsis.</strong> Paris, de nos jours. Le vélo s'impose comme le transport écologique de la capitale, mais quand la chaîne casse, le cycliste est seul : impossible de savoir quel réparateur est disponible près de lui. Fair'repair, startup fondée par deux ingénieurs passionnés de vélo, veut changer le scénario avec une plateforme web qui met en relation, en temps réel, les cyclistes et les réparateurs les plus proches, pour un dépannage immédiat ou un rendez-vous planifié.</p>
+        <p><strong>Le besoin.</strong> Les clients doivent pouvoir localiser les réparateurs sur une carte, réserver un service (adresse d'intervention, date immédiate ou planifiée) et suivre leurs demandes. Les réparateurs, eux, confirment ou annulent les demandes reçues, gèrent leurs services (titre, tarif, rayon d'intervention) et consultent leurs gains.</p>
+        <p><strong>Mon rôle.</strong> Rédaction du cahier des charges fonctionnel (contexte, acteurs, cas d'utilisation, objectifs). Conception de la base de données avec Merise : MCD avec une table UTILISATEUR unique, dont le type distingue client, réparateur, admin et super-admin. Développement en PHP orienté objet du module « mot de passe oublié » : réinitialisation par 2 questions de sécurité sur 5, réponses hachées et vérifiées sans tenir compte des majuscules ni des accents. Fiche de mesure Green IT du site.</p>
+        <p><strong>Technos.</strong> PHP (POO), MySQL, HTML, CSS, JavaScript, Merise (MCD / MLD), Git.</p>
+        <p><strong>Compétences mobilisées.</strong> Répondre aux incidents et aux demandes d'assistance et d'évolution · Travailler en mode projet · Mettre à disposition des utilisateurs un service informatique.</p>
+        <!-- Images supplémentaires (facultatif) -->
+        <div class="modal__gallery">
+          <img src="images/projet1-a.jpg" alt="">
+          <img src="images/projet1-b.jpg" alt="">
+        </div>
+        <p class="modal__links">
+          <a href="#" target="_blank" rel="noopener">Code source ↗</a>
+          <a href="docs/projet1.pdf" target="_blank" rel="noopener">Documentation ↗</a>
+        </p>
+      </div>
+    </article>
+
+    <!-- ===== RÉALISATION 2 ===== -->
+    <article class="film reveal" tabindex="0">
+      <div class="film__poster">
+        <img src="images/projet2.jpg" alt="Capture du projet Club de lecture">
+        <span class="film__rating">R2</span>
+      </div>
+      <div class="film__info">
+        <h3>Club de lecture</h3>
+        <p class="film__genre">Application web · PHP · MySQL</p>
+        <p class="film__year">2026 · En formation</p>
+      </div>
+      <div class="film__details" hidden>
+        <p class="modal__tag">Réalisation 2 · Contexte : formation · du 27/03/26 au 01/04/26</p>
+        <h3>Club de lecture</h3>
+        <p><strong>Synopsis.</strong> Un club de lecture veut une application web pour réunir ses membres autour des livres : suivre ses lectures, partager ses avis et organiser les sessions du club.</p>
+        <p><strong>Mon rôle.</strong> Conception de la base de données et du script SQL. Développement en PHP de l'inscription et de la connexion des membres, de la gestion des livres et des auteurs, des avis (ajout, modification, suppression), du suivi de progression de lecture et du tableau de bord.</p>
+        <p><strong>Technos.</strong> PHP, MySQL / MariaDB, HTML, CSS, Git / GitHub.</p>
+        <p><strong>Compétences mobilisées.</strong> Répondre aux incidents et aux demandes d'assistance et d'évolution · Travailler en mode projet · Mettre à disposition des utilisateurs un service informatique.</p>
+        <p class="modal__links"><a href="#" target="_blank" rel="noopener">Code source ↗</a></p>
+      </div>
+    </article>
+
+
+  </div>
+</section>
+
+<!-- ============================================================
+     04 — TOURNAGE (ALTERNANCE PARITEL)
+     ============================================================ -->
+<section class="section" id="tournage">
+  <div class="section__head reveal">
+    <span class="section__num">Scène 03</span>
+    <h2 class="section__title">Sur le tournage</h2>
+    <p class="section__intro">Mon alternance chez Paritel.</p>
+  </div>
+
+  <div class="studio reveal">
+    <div class="studio__card">
+      <!-- LOGO / PHOTO ENTREPRISE : images/entreprise.jpg -->
+      <img src="images/entreprise.jpg" alt="Paritel">
+      <dl class="specs specs--compact">
+        <div><dt>Studio</dt><dd>Paritel</dd></div>
+        <div><dt>Rôle</dt><dd>Technicien hotline</dd></div>
+        <div><dt>Depuis</dt><dd>Septembre 2026</dd></div>
+        <div><dt>Rythme</dt><dd>3 jours entreprise / 2 jours école</dd></div>
+      </dl>
+    </div>
+    <div class="studio__text">
+      <p>Paritel accompagne les entreprises dans leurs télécoms (téléphonie, internet, mobilité) et leur sécurité (alarme, vidéosurveillance). J'y travaille au sein du service technique client (STC), qui assiste les clients professionnels au quotidien.</p>
+    </div>
+  </div>
+
+  <!-- MISSIONS : une « prise » par mission -->
+  <div class="takes">
+    <div class="take reveal">
+      <span class="take__clap">Prise 1</span>
+      <h4>Alarme et vidéosurveillance</h4>
+      <p>Diagnostic à distance et paramétrage des alarmes et des caméras des clients professionnels, escalade vers les techniciens terrain si nécessaire.</p>
+    </div>
+    <div class="take reveal">
+      <span class="take__clap">Prise 2</span>
+      <h4>Mobilité</h4>
+      <p>Assistance sur les lignes et forfaits mobiles, la configuration des terminaux et les problèmes de réseau ou de messagerie.</p>
+    </div>
+    <div class="take reveal">
+      <span class="take__clap">Prise 3</span>
+      <h4>Kairos et Olympe</h4>
+      <p>Création, suivi et clôture des demandes et incidents dans Kairos ; consultation et mise à jour des données clients dans la base Olympe.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     05 — MAKING-OF (VEILLE TECHNOLOGIQUE)
+     ============================================================ -->
+<section class="section" id="veille">
+  <div class="section__head reveal">
+    <span class="section__num">Scène 05</span>
+    <h2 class="section__title">Making-of</h2>
+    <p class="section__intro">Veille technologique : <em>L'IA modifie-t-elle la prise de décision dans le football ? (recrutement, coaching, arbitrage)</em></p>
+  </div>
+
+  <div class="veille__intro reveal">
+    <p>Passionné de football depuis l'enfance et étudiant en informatique, j'ai choisi ce sujet parce qu'il réunit mes deux univers : comprendre comment l'intelligence artificielle, nourrie par des millions de données, transforme la façon dont on recrute, entraîne et arbitre dans le football, et comment cette même révolution s'invite aujourd'hui dans le cinéma.</p>
+    <p><strong>Ma méthode :</strong> depuis le 17/11/2026, 9 alertes Google hebdomadaires (« intelligence artificielle » football, « hors-jeu semi-automatique », VAR arbitrage technologie, IA recrutement football, data football recrutement, TacticAI, AI football scouting, AI football tactics, « semi-automated offside »), complétées par des flux RSS (Feedly) et des sources spécialisées (FIFA Innovation, Google DeepMind, Clubic, The Next Web…). Chaque article retenu est daté, sourcé et commenté.</p>
+    <p class="veille__maj">Dernière mise à jour : 01/12/2026</p>
+  </div>
+
+  <div class="articles">
+    <article class="article reveal">
+      <img src="images/veille7.jpg" alt="">
+      <div>
+        <time>28/11/2026</time>
+        <h4>Recrutement : le Celtic s'associe à Pluto Data Analytics</h4>
+        <p>Le Celtic Glasgow a annoncé un partenariat avec Pluto Data Analytics, une société de modélisation prédictive issue des mathématiques appliquées au football. Ses modèles estiment ce qu'un joueur apporte aux chances de victoire d'une équipe : notes de joueurs, courbes de progression selon l'âge, modèles de valorisation et alertes automatiques sur des joueurs de championnats peu suivis. Le PDG de Pluto précise que l'outil ne remplace pas les recruteurs, qui jugent toujours le style de jeu, les blessures et le caractère.</p>
+        <p><strong>Ce que j'en retiens :</strong> même un club historique adopte la donnée pour recruter. On retrouve le schéma de Manchester City : l'algorithme présélectionne, l'humain décide.</p>
+        <a href="https://sports.yahoo.com/sports-business/articles/celtics-partnership-pluto-data-analytics-115000015.html" target="_blank" rel="noopener">Source : Yahoo Sports ↗</a>
+      </div>
+    </article>
+    <article class="article reveal">
+      <img src="images/veille8.jpg" alt="">
+      <div>
+        <time>27/11/2026</time>
+        <h4>Footbao : l'IA repère les jeunes talents pour les Corinthians</h4>
+        <p>La startup suisse Footbao analyse les vidéos de match envoyées par les joueurs : l'IA fait un premier tri, puis des analystes notent chaque joueur sur 24 critères physiques, tactiques, techniques et mentaux. Le club brésilien des Corinthians a signé un contrat de 12 mois pour s'en servir dans la détection des jeunes. Footbao revendique 446 000 inscrits et 50 clubs partenaires, et insiste : l'œil humain reste indispensable.</p>
+        <p><strong>Ce que j'en retiens :</strong> l'IA rend la détection accessible aux clubs qui ont moins de moyens. C'est aussi un vrai défi technique : stocker et analyser des centaines de milliers de vidéos demande une infrastructure cloud solide.</p>
+        <a href="https://dealroom.co/news/176481-swiss-ai-scouting-startup-footbao-raises-599k-signs-corinthians" target="_blank" rel="noopener">Source : Dealroom ↗</a>
+      </div>
+    </article>
+    <article class="article reveal">
+      <img src="images/veille9.jpg" alt="">
+      <div>
+        <time>23/11/2026</time>
+        <h4>Tribune : ce que l'IA peut apprendre de l'expérience des entraîneurs</h4>
+        <p>Dans une tribune, Imad Rochd, spécialiste de la transformation digitale, propose d'utiliser l'IA pour que les clubs ne perdent plus le savoir-faire de leurs entraîneurs quand ils partent. L'IA servirait à retrouver des situations de jeu comparables et à préparer des cas d'étude pour les éducateurs, mais l'appréciation des joueurs reste une responsabilité humaine.</p>
+        <p><strong>Ce que j'en retiens :</strong> l'IA peut aussi servir à conserver et transmettre la connaissance, pas seulement à analyser des statistiques. C'est une question de gestion des données et de capitalisation du savoir.</p>
+        <a href="https://telquel.ma/2026/11/23/tribune-football-et-performance-sportive-ce-que-lia-peut-apprendre-de-lexperience-du-terrain_2019332" target="_blank" rel="noopener">Source : TelQuel ↗</a>
+      </div>
+    </article>
+    <article class="article reveal">
+      <img src="images/veille6.jpg" alt="">
+      <div>
+        <time>25/08/2026</time>
+        <h4>Recrutement : Manchester City a utilisé l'IA pour trouver l'héritier de De Bruyne</h4>
+        <p>Le documentaire <em>A Beautiful Obsession</em> (Prime Video) montre comment Manchester City a cherché le successeur de Kevin De Bruyne. Un modèle d'apprentissage automatique a réduit 43 statistiques de jeu à 7 variables, puis a classé les joueurs selon leur ressemblance avec le meilleur De Bruyne. Résultat : Rayan Cherki, recruté à Lyon pour 36,5 M€ (jusqu'à 42,5 M€ avec les bonus). Les recruteurs suivaient déjà le joueur, et le club a vérifié son mental auprès de ses anciens entraîneurs.</p>
+        <p><strong>Ce que j'en retiens :</strong> l'IA présélectionne les profils grâce aux données, mais l'humain garde la décision finale. C'est un exemple concret de traitement de données (réduction de dimensions, regroupement par similarité) au service d'une décision à 40 millions d'euros.</p>
+        <a href="https://www.forbesargentina.com/innovacion/la-ia-manchester-city-eligio-heredero-kevin-bruyne-una-apuesta-casi-us-50-millones-n96347" target="_blank" rel="noopener">Source : Forbes Argentina ↗</a>
+      </div>
+    </article>
+    <article class="article reveal">
+      <img src="images/veille2.jpg" alt="">
+      <div>
+        <time>11/06/2026</time>
+        <h4>TacticAI : l'IA de Google DeepMind anticipe le jeu de Palmeiras</h4>
+        <p>Développé à l'origine avec Liverpool pour analyser les corners, TacticAI prévoit les mouvements des joueurs jusqu'à huit secondes à l'avance et propose des ajustements tactiques. Le club brésilien de Palmeiras est le premier à l'utiliser en jeu ouvert : ses analystes déplacent virtuellement les joueurs et observent l'effet sur les deux équipes. Lors des tests avec Liverpool, les experts du club avaient préféré les suggestions de l'IA dans environ 90 % des cas.</p>
+        <p><strong>Ce que j'en retiens :</strong> l'IA ne remplace pas l'entraîneur, elle devient un outil d'aide à la décision. C'est un bel exemple de « data science » appliquée au terrain.</p>
+        <a href="https://thenextweb.com/news/google-deepmind-tacticai-football-palmeiras-predict-plays" target="_blank" rel="noopener">Source : The Next Web ↗</a>
+      </div>
+    </article>
+    <article class="article reveal">
+      <img src="images/veille1.jpg" alt="">
+      <div>
+        <time>03/06/2026</time>
+        <h4>Coupe du monde 2026 : le hors-jeu semi-automatique alerte directement les arbitres</h4>
+        <p>Pour la première fois dans une Coupe du monde masculine, le système de hors-jeu semi-automatique prévient directement les arbitres assistants en cas de hors-jeu évident. Chaque stade est équipé de 16 caméras de suivi optique, qui produisent plus de 150 millions de données par match. Tous les joueurs sont scannés en 3D pour créer des avatars, et un assistant d'IA générative, Football AI Pro, fournit aux 48 équipes des analyses avant et après chaque match.</p>
+        <p><strong>Ce que j'en retiens :</strong> l'arbitrage devient un vrai système d'information. Les données sont capturées, traitées en temps réel puis restituées en 3D aux arbitres, aux équipes et aux diffuseurs.</p>
+        <a href="https://inside.fifa.com/fr/innovation/news/hors-jeu-decisions-arbitrage-cameras-innovation-coupe-du-monde-2026" target="_blank" rel="noopener">Source : FIFA ↗</a>
+      </div>
+    </article>
+    <article class="article reveal">
+      <img src="images/veille3.jpg" alt="">
+      <div>
+        <time>08/01/2026</time>
+        <h4>PSG – OM commenté en italien par une IA sur Ligue1+</h4>
+        <p>Lors du Trophée des champions, la plateforme Ligue1+ a proposé à ses abonnés italiens un commentaire du match généré par une voix de synthèse. Développée par la société CAMB.AI, elle s'appuie sur les propos tenus en français par les journalistes de la plateforme.</p>
+        <p><strong>Ce que j'en retiens :</strong> l'IA permet de diffuser un même contenu dans plusieurs langues sans multiplier les équipes. Mais elle pose une vraie question pour les métiers du commentaire sportif.</p>
+        <a href="https://www.lalibre.be/economie/digital/2026/01/08/un-test-inedit-va-sinviter-lors-de-la-rencontre-psgom-ce-jeudi-soir-RPQSKYUUTBHJVMXJACT36XEMBI/" target="_blank" rel="noopener">Source : La Libre ↗</a>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="sub reveal">Ouverture : la même révolution au cinéma</h3>
+  <div class="articles">
+    <article class="article reveal">
+      <img src="images/veille4.jpg" alt="">
+      <div>
+        <time>22/07/2026</time>
+        <h4>Hollywood, d'abord méfiant, adopte progressivement l'IA</h4>
+        <p>Netflix a utilisé l'IA générative sur environ 300 titres, surtout en post-production : visualisation des concepts, étalonnage, plans complexes. La plateforme a aussi racheté InterPositive, une société cofondée par Ben Affleck. Lionsgate s'associe à Runway, un générateur de vidéos par IA, et certaines productions tournent désormais sans fond vert, avec des décors générés par IA quelques minutes après la prise.</p>
+        <p><strong>Ce que j'en retiens :</strong> l'IA s'installe surtout dans les coulisses, pour gagner du temps et réduire les coûts. Des acteurs comme Matt Damon s'interrogent toutefois sur l'avenir des métiers du tournage.</p>
+        <a href="https://www.ewn.co.za/2026/07/22/a-once-wary-hollywood-slowly-warms-to-ai" target="_blank" rel="noopener">Source : AFP via EWN ↗</a>
+      </div>
+    </article>
+    <article class="article reveal">
+      <img src="images/veille5.jpg" alt="">
+      <div>
+        <time>13/01/2025</time>
+        <h4>Doublage : l'IA recrée la voix française de Stallone</h4>
+        <p>Pour le film <em>Armored</em>, la startup ElevenLabs a recréé par IA la voix d'Alain Dorval, voix française de Stallone dans <em>Rocky</em> et <em>Rambo</em>, décédé en 2024. Sa fille affirme ne jamais avoir validé cette diffusion. La bande-annonce, jugée peu convaincante, a relancé le débat sur l'avenir du doublage.</p>
+        <p><strong>Ce que j'en retiens :</strong> la technique est prête, mais le cadre juridique et éthique (consentement, droit à la voix, protection des données) reste à construire.</p>
+        <a href="https://www.clubic.com/actualite-549971-c-est-officiel-une-ia-a-reproduit-la-voix-du-doubleur-de-sylvester-stallone-decede-en-2024.html" target="_blank" rel="noopener">Source : Clubic ↗</a>
+      </div>
+    </article>
+  </div>
+</section>
+<!-- ============================================================
+     06 — TABLEAU DE SYNTHÈSE E5
+     Coche les cases avec ● (mettre <td class="on">●</td>) ou laisse vide.
+     ============================================================ -->
+<section class="section section--dark" id="synthese">
+  <div class="section__head reveal">
+    <span class="section__num">Scène 04</span>
+    <h2 class="section__title">Tableau de synthèse</h2>
+    <p class="section__intro">Compétences du bloc 1 mobilisées dans chaque réalisation (R1 Fair'repair · R2 Club de lecture). Le portfolio et la veille technologique couvrent « Organiser son développement professionnel » : voir le tableau officiel.</p>
+  </div>
+
+  <div class="table-wrap reveal">
+    <table class="synth">
+      <thead>
+        <tr>
+          <th>Compétence</th>
+          <th>R1</th><th>R2</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Gérer le patrimoine informatique</td><td></td><td></td></tr>
+        <tr><td>Répondre aux incidents et aux demandes d'assistance et d'évolution</td><td class="on">●</td><td class="on">●</td></tr>
+        <tr><td>Développer la présence en ligne de l'organisation</td><td></td><td></td></tr>
+        <tr><td>Travailler en mode projet</td><td class="on">●</td><td class="on">●</td></tr>
+        <tr><td>Mettre à disposition des utilisateurs un service informatique</td><td class="on">●</td><td class="on">●</td></tr>
+        <tr><td>Organiser son développement professionnel</td><td></td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <!-- Fichier officiel du tableau de synthèse (facultatif) -->
+  <p class="center reveal"><a href="docs/tableau-synthese.pdf" class="btn btn--ghost" target="_blank" rel="noopener">Tableau officiel (PDF)</a></p>
+</section>
+<!-- ============================================================
+     07 — RÉCOMPENSES (CERTIFICATIONS)
+     ============================================================ -->
+<section class="section section--dark" id="recompenses">
+  <div class="section__head reveal">
+    <span class="section__num">Scène 06</span>
+    <h2 class="section__title">Récompenses</h2>
+  </div>
+
+  <div class="awards">
+    <div class="award reveal">
+      <span class="award__laurel" aria-hidden="true"></span>
+      <h4>BTS MCO</h4>
+      <p>Diplôme obtenu · 2025</p>
+    </div>
+    <div class="award reveal">
+      <span class="award__laurel" aria-hidden="true"></span>
+      <h4>[Certification, ex. PIX]</h4>
+      <p>[Organisme · Année]</p>
+    </div>
+    <div class="award reveal">
+      <span class="award__laurel" aria-hidden="true"></span>
+      <h4>[Certification]</h4>
+      <p>[Organisme · Année]</p>
+    </div>
+    <div class="award reveal">
+      <span class="award__laurel" aria-hidden="true"></span>
+      <h4>[Certification]</h4>
+      <p>[Organisme · Année]</p>
+    </div>
+  </div>
+  
+</section>
+  <!-- COMPÉTENCES : modifie la liste -->
+  <h3 class="sub reveal">Au générique de mes compétences</h3>
+  <ul class="skills reveal">
+    <li>PHP (POO)</li><li>SQL · MySQL / MariaDB</li><li>HTML · CSS · JavaScript</li>
+    <li>Bootstrap</li><li>C# / .NET</li><li>Python</li><li>Git · GitHub</li>
+    <li>Merise (MCD / MLD)</li><li>Virtualisation (UTM)</li><li>Réseau (TCP/IP, DNS)</li>
+  </ul>
+</section>
+
+<!-- ============================================================
+     08 — HORS-CHAMP (LOISIRS + GALERIE)
+     ============================================================ -->
+<section class="section" id="hors-champ">
+  <div class="section__head reveal">
+    <span class="section__num">Scène 07</span>
+    <h2 class="section__title">Hors-champ</h2>
+    <p class="section__intro">Ce qui se passe quand la caméra ne tourne pas.</p>
+  </div>
+
+  <div class="hobbies">
+    <article class="hobby reveal">
+      <!-- IMAGE : images/football.jpg -->
+      <img src="images/football.jpg" alt="Football">
+      <div class="hobby__text">
+        <span class="hobby__tag">Genre : sport</span>
+        <h3>Le football</h3>
+        <p>
+          Avant le cinéma, il y a eu le terrain. Enfant, j'ai porté les couleurs d'un club. J'ai quitté la compétition très tôt, mais le ballon, lui, ne m'a jamais quitté : je joue toujours en loisir, je vibre devant les matchs, au stade comme devant l'écran, et je prolonge la partie manette en main.
+        </p>
+        <p>
+          Dernière séance en date : <strong>France – Ukraine</strong> au Parc des Princes, le 13/11/2025,
+          victoire 4-0 des Bleus. Supporter du <strong>FC Barcelone</strong>, je fais partie de la Penya parisienne,
+          où je partage cette passion avec d'autres fans.
+        </p>
+      </div>
+    </article>
+
+    <article class="hobby hobby--reverse reveal">
+      <!-- IMAGE : images/cinema.jpg (ex. une image de Babylon) -->
+      <img src="images/cinema.jpg" alt="Cinéma">
+      <div class="hobby__text">
+        <span class="hobby__tag">Genre : drame, comédie, tout</span>
+        <h3>Le cinéma</h3>
+        <p>
+          Le cinéma est arrivé plus tard dans ma vie, mais il y a pris toute la place. En salle, chez moi
+          ou sur les plateformes, j'ai appris à apprécier les histoires, les ambiances et les émotions
+          qu'un film peut transmettre.
+        </p>
+        <p>
+          Mon coup de cœur de ces dernières années : <strong>Babylon</strong> de Damien Chazelle.
+          Aujourd'hui, je suis les sorties, j'analyse ce que je regarde et je partage mes avis.
+          C'est d'ailleurs lui qui a inspiré la mise en scène de ce portfolio.
+        </p>
+      </div>
+    </article>
+  </div>
+
+  <p class="bonus reveal">
+    <span>Bonus</span> Montage vidéo · Photographie · Jeux vidéo · Pop culture japonaise
+  </p>
+
+  <!-- GALERIE : images/galerie1.jpg à galerie6.jpg (ajoute ou retire des <img>) -->
+  <h3 class="sub reveal">Galerie</h3>
+  <p class="section__intro reveal" style="margin:-1rem 0 1.5rem">Quelques images pour me connaître.</p>
+  <div class="gallery reveal">
+    <img src="images/galerie1.jpg" alt="">
+    <img src="images/galerie2.jpg" alt="">
+    <img src="images/galerie3.jpg" alt="">
+    <img src="images/galerie4.jpg" alt="">
+    <img src="images/galerie5.jpg" alt="">
+    <img src="images/galerie6.jpg" alt="">
+  </div>
+</section>
+
+
+</main>
+
+<!-- ============================================================
+     08 — GÉNÉRIQUE (CONTACT)
+     ============================================================ -->
+<footer class="credits" id="generique">
+  <p class="credits__end">Fin</p>
+  <p class="credits__exit">Process exited with code 0 — build: <span class="ok">success</span></p>
+  <div class="credits__roll">
+    <p><span>Réalisé par</span>Charles Eboma</p>
+    <p><span>E-mail</span><a href="mailto:charles.eboma19@gmail.com">charles.eboma19@gmail.com</a></p>
+    <p><span>LinkedIn</span><a href="https://www.linkedin.com/in/charles-eboma-5ba055257" target="_blank" rel="noopener">Charles Eboma</a></p>
+    <p><span>GitHub</span><a href="[https://github.com/...]" target="_blank" rel="noopener">[github.com/…]</a></p>
+    <p><span>Production</span>INGETIS Paris · BTS SIO session 2027</p>
+  </div>
+  <p class="credits__copy">© <span id="year"></span> Charles Eboma — Tous droits réservés</p>
+</footer>
+
+<!-- Fenêtre de détail des réalisations -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__box">
+    <button class="modal__close" data-close aria-label="Fermer">✕</button>
+    <div class="modal__body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
